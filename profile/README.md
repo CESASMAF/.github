@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/CESASMAF/.github/main/profile/assets/logo-horizontal.png" alt="Raros Boa Vista" width="420" />
+
 # CESASMAF
 
 ### Centro de Serviço e Assistência Social Maria Fernandes
